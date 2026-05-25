@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+*.zip
+
+# Environment variables
+.env
+.env.local
+.env.production
+.environment.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+*.lcov
+
+# Angular
+.angular/
+*.ngfactory.ts
+*.ngstyle.ts
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Mochawesome reports (optional - you can keep these if needed)
+mochawesome-report/
